@@ -1,0 +1,379 @@
+
+
+/*--------------------------------------------------------------------- File Name: responsive.css ---------------------------------------------------------------------*/
+
+
+/*------------------------------------------------------------------- 991px x 768px ---------------------------------------------------------------------*/
+
+@media (min-width: 1200px) and (max-width: 1342px) {}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+    .book_room h1 {
+        font-size: 28px;
+    }
+    .carousel-indicators {
+        bottom: 17px;
+    }
+    .about_img {
+        margin-right: 0px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .navigation.navbar-dark .navbar-nav .nav-link {
+        margin: 0 10px;
+    }
+    .carousel-item img {
+        min-height: 570px;
+    }
+    .book_room h1 {
+        font-size: 19px;
+    }
+    .carousel-indicators {
+        bottom: 27px;
+    }
+    .about_img {
+        margin-right: 0px;
+    }
+    .book_btn {
+        padding: 5px 0;
+    }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+    .header {
+        height: 76px;
+    }
+    .carousel-item img {
+        min-height: 570px;
+    }
+    .carousel-indicators {
+        bottom: 27px;
+    }
+    .about .titlepage {
+        max-width: inherit;
+    }
+    .about_img {
+        margin-right: 0px;
+        margin-top: 30px;
+    }
+    .main_form .send_btn {
+        margin-bottom: 30px;
+    }
+    ul.link_menu {
+        margin-bottom: 20px;
+    }
+    .navigation.navbar {
+        float: right;
+        display: inherit !important;
+        padding: 0;
+        width: 100%;
+        padding-top: 5px !important;
+    }
+    .navigation .navbar-collapse {
+        background: #0f1521;
+        padding: 20px;
+        margin-top: 56px;
+        position: absolute;
+        width: 100%;
+        margin-right: 20px;
+        z-index: 999;
+    }
+    .navigation.navbar-dark .navbar-nav .nav-link {
+        padding: 10px 0;
+        color: #fff;
+    }
+    .navigation.navbar-dark .navbar-toggler {
+        border: inherit;
+        float: right;
+        padding-top: 9px;
+    }
+    .navigation.navbar-dark .navbar-toggler-icon {
+        background: url(../images/menu_icon.png);
+        background-repeat: no-repeat;
+    }
+    .d_none {
+        display: none;
+    }
+}
+
+@media (max-width: 575px) {
+    .logo {
+        text-align: center !important;
+        padding-bottom: 6px;
+        float: left;
+    }
+    .header {
+        height: 84px;
+    }
+    .carousel-item img {
+        min-height: 570px;
+    }
+    .book_room h1 {
+        font-size: 20px;
+        line-height: 25px;
+        padding-bottom: 15px;
+    }
+    .book_now .online_book {
+        margin-bottom: 20px;
+    }
+    .book_btn {
+        padding: 5px 0;
+    }
+    .about .titlepage {
+        max-width: inherit;
+    }
+    .about_img {
+        margin-right: 0px;
+        margin-top: 30px;
+    }
+    .main_form .send_btn {
+        margin-bottom: 30px;
+    }
+    ul.link_menu {
+        margin-bottom: 20px;
+    }
+    .navigation.navbar {
+        float: right;
+        display: inherit !important;
+        padding: 0;
+        width: 100%;
+    }
+    .navigation .navbar-collapse {
+        background: #0f1521;
+        padding: 20px;
+       margin-top: -5px;
+        position: absolute;
+        width: 100%;
+        margin-right: 20px;
+        z-index: 999;
+    }
+    .navigation.navbar-dark .navbar-nav .nav-link {
+        padding: 10px 0;
+        color: #fff;
+    }
+    .navigation.navbar-dark .navbar-toggler {
+        float: right;
+        border: inherit;
+        margin-top: -61px;
+    }
+    .testimonial_box {
+        padding: 0px 19px 40px 20px;
+    }
+    .navigation.navbar-dark .navbar-toggler-icon {
+        background: url(../images/menu_icon.png);
+        background-repeat: no-repeat;
+    }
+    .d_none {
+        display: none;
+    }
+}
+
+
+
+/* =====================================
+   ESPINAS PALACE - RESPONSIVE DESIGN
+===================================== */
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 991px) {
+
+    .header {
+        height: auto;
+        min-height: 86px;
+    }
+
+    .navigation.navbar-dark .navbar-nav .nav-link {
+        margin: 0 8px;
+        font-size: 14px;
+    }
+
+    .our_room .room .bed_room {
+        padding: 25px 15px;
+    }
+
+    .our_room .room .bed_room h3 {
+        font-size: 21px;
+    }
+
+    .about_img {
+        margin-right: 0;
+    }
+
+    html[lang="fa"] .about_img {
+        margin-left: 0;
+    }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+
+    .header {
+        height: auto;
+        min-height: 76px;
+        padding: 12px 0;
+    }
+
+    .navigation.navbar {
+        padding-top: 0 !important;
+    }
+
+    .navigation .navbar-collapse {
+        background: #142536;
+        border-radius: 0 0 12px 12px;
+        padding: 15px 20px;
+        margin-top: 10px;
+        box-shadow: 0 12px 25px rgba(0, 0, 0, .15);
+    }
+
+    .navigation.navbar-dark .navbar-nav .nav-link {
+        color: #fff;
+        padding: 12px 10px;
+        margin: 0;
+        border-bottom: 1px solid rgba(255, 255, 255, .08);
+    }
+
+    .navigation.navbar-dark .navbar-nav .nav-link:hover,
+    .navigation.navbar-dark .navbar-nav .active > .nav-link {
+        color: #dfc493;
+        border-bottom-color: #c5a46d;
+    }
+
+    .navigation.navbar-dark .navbar-toggler {
+        border: 1px solid #c5a46d;
+        border-radius: 6px;
+        padding: 7px 10px;
+        margin-top: 0;
+    }
+
+    .carousel-item img {
+        min-height: 430px;
+        object-fit: cover;
+    }
+
+    .booking_ocline {
+        top: 50%;
+    }
+
+    .book_room {
+        padding: 22px 18px;
+    }
+
+    .book_room h1 {
+        font-size: 21px;
+    }
+
+    .titlepage h2 {
+        font-size: 28px;
+        line-height: 1.5;
+    }
+
+    .about {
+        padding-top: 45px;
+    }
+
+    .about .titlepage {
+        max-width: 100%;
+    }
+
+    .about_img {
+        margin: 25px 0 0;
+    }
+
+    .our_room {
+        margin-top: 45px;
+        padding: 50px 0 25px;
+    }
+
+    .our_room .room {
+        margin-bottom: 25px;
+    }
+
+    .gallery {
+        padding-top: 50px;
+    }
+
+    .blog {
+        margin-top: 45px;
+        padding: 50px 0 25px;
+    }
+
+    .contact {
+        margin-top: 45px;
+    }
+
+    .main_form .send_btn {
+        margin-bottom: 20px;
+    }
+
+    .footer {
+        margin-top: 50px;
+        padding-top: 45px;
+    }
+
+    .footer h3 {
+        font-size: 21px;
+    }
+
+    ul.link_menu {
+        margin-bottom: 25px;
+    }
+
+    .copyright {
+        margin-top: 35px;
+    }
+
+    html[lang="fa"] .navigation.navbar {
+        float: left;
+    }
+
+    html[lang="fa"] .navigation.navbar-dark .navbar-toggler {
+        float: left;
+    }
+
+    html[lang="fa"] .navigation .navbar-collapse {
+        right: 0;
+        left: auto;
+        margin-right: 0;
+    }
+
+    html[lang="fa"] .logo {
+        float: right;
+    }
+
+    html[lang="fa"] .book_room {
+        border-right: 5px solid #c5a46d;
+        border-left: none;
+    }
+
+    html[lang="fa"] .footer h3,
+    html[lang="fa"] ul.conta li,
+    html[lang="fa"] ul.link_menu li {
+        text-align: right;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 400px) {
+
+    .titlepage h2 {
+        font-size: 25px;
+    }
+
+    .book_room {
+        padding: 18px 12px;
+    }
+
+    .book_room h1 {
+        font-size: 18px;
+    }
+
+    .book_now .online_book {
+        height: 45px;
+    }
+
+    .book_btn,
+    .main_form .send_btn {
+        font-size: 17px;
+    }
+}
